@@ -1,0 +1,103 @@
+{
+	"abstract" : true,
+	"backtrace" : 5,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"find_package",
+			"include",
+			"set_target_properties",
+			"set_property"
+		],
+		"files" : 
+		[
+			"/usr/share/cmake-4.2/Modules/FindOpenGL.cmake",
+			"raylib/cmake/LibraryConfigurations.cmake",
+			"raylib/src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 57,
+				"parent" : 0
+			},
+			{
+				"file" : 1,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 62,
+				"parent" : 2
+			},
+			{
+				"file" : 0,
+				"parent" : 3
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 828,
+				"parent" : 4
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 829,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 831,
+				"parent" : 4
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"id" : "OpenGL::GL::@7d429ebd5d102775094d",
+	"imported" : true,
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 6,
+			"id" : "OpenGL::OpenGL::@7d429ebd5d102775094d"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "OpenGL::GLX::@7d429ebd5d102775094d"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 6,
+			"id" : "OpenGL::OpenGL::@7d429ebd5d102775094d"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "OpenGL::GLX::@7d429ebd5d102775094d"
+		}
+	],
+	"local" : true,
+	"name" : "OpenGL::GL",
+	"paths" : 
+	{
+		"build" : "raylib/raylib",
+		"source" : "raylib/src"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

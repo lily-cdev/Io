@@ -1,0 +1,809 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 4,
+					"id" : "Fontconfig::Fontconfig::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-Fontconfig__Fontconfig-Debug-c9b9520c234c4eac24b1.json",
+					"name" : "Fontconfig::Fontconfig",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "Fontconfig::Fontconfig::@7d429ebd5d102775094d",
+					"jsonFile" : "target-Fontconfig__Fontconfig-Debug-c01242dc2f20d2f25bad.json",
+					"name" : "Fontconfig::Fontconfig",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "Freetype::Freetype::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-Freetype__Freetype-Debug-f3adb627fa5e8c725bc1.json",
+					"name" : "Freetype::Freetype",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "Freetype::Freetype::@7d429ebd5d102775094d",
+					"jsonFile" : "target-Freetype__Freetype-Debug-562344dfeb2afe008dca.json",
+					"name" : "Freetype::Freetype",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "OpenGL::EGL::@7d429ebd5d102775094d",
+					"jsonFile" : "target-OpenGL__EGL-Debug-7ca92bd7e5c7b9577c38.json",
+					"name" : "OpenGL::EGL",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "OpenGL::GL::@7d429ebd5d102775094d",
+					"jsonFile" : "target-OpenGL__GL-Debug-b66195b8c25d2806a13b.json",
+					"name" : "OpenGL::GL",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "OpenGL::GLES2::@7d429ebd5d102775094d",
+					"jsonFile" : "target-OpenGL__GLES2-Debug-c5a1a71016191ef650ce.json",
+					"name" : "OpenGL::GLES2",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "OpenGL::GLES3::@7d429ebd5d102775094d",
+					"jsonFile" : "target-OpenGL__GLES3-Debug-94ef06f7f3dc46d81067.json",
+					"name" : "OpenGL::GLES3",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "OpenGL::GLX::@7d429ebd5d102775094d",
+					"jsonFile" : "target-OpenGL__GLX-Debug-7dabf3678d04fee72be6.json",
+					"name" : "OpenGL::GLX",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "OpenGL::OpenGL::@7d429ebd5d102775094d",
+					"jsonFile" : "target-OpenGL__OpenGL-Debug-a7ab5993b6b0990451dd.json",
+					"name" : "OpenGL::OpenGL",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "Threads::Threads::@9b50ec0f4b893e94b571",
+					"jsonFile" : "target-Threads__Threads-Debug-d62da33a83e48b911162.json",
+					"name" : "Threads::Threads",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::ICE::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__ICE-Debug-6acbf2955fd568c9c6c1.json",
+					"name" : "X11::ICE",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::ICE::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__ICE-Debug-47f6637b2c7eec491b6f.json",
+					"name" : "X11::ICE",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::SM::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__SM-Debug-3526449c7cdd6d22030b.json",
+					"name" : "X11::SM",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::SM::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__SM-Debug-99753a458d7d63a06e36.json",
+					"name" : "X11::SM",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::X11::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__X11-Debug-b0b4669f1c6cd5caf589.json",
+					"name" : "X11::X11",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::X11::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__X11-Debug-3cd597f0a73a49a0a6cd.json",
+					"name" : "X11::X11",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::XRes::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__XRes-Debug-5123cffa4b704a038aff.json",
+					"name" : "X11::XRes",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::XRes::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__XRes-Debug-bbba633863647cc9ce36.json",
+					"name" : "X11::XRes",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xau::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xau-Debug-b16aac751a365dcb8629.json",
+					"name" : "X11::Xau",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xau::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xau-Debug-e1f51225a873503df3aa.json",
+					"name" : "X11::Xau",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xcomposite::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xcomposite-Debug-13e29bfd6bb7ff5597cc.json",
+					"name" : "X11::Xcomposite",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xcomposite::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xcomposite-Debug-194d2d64c537e919fba1.json",
+					"name" : "X11::Xcomposite",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xcursor::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xcursor-Debug-54e5f941fc9bd1a986ab.json",
+					"name" : "X11::Xcursor",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xcursor::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xcursor-Debug-a053d204288cb9222caf.json",
+					"name" : "X11::Xcursor",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xdamage::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xdamage-Debug-46996f80f85197972ab6.json",
+					"name" : "X11::Xdamage",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xdamage::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xdamage-Debug-fad1154f95499fce7cd6.json",
+					"name" : "X11::Xdamage",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xdmcp::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xdmcp-Debug-97bdd5d3098905ec6157.json",
+					"name" : "X11::Xdmcp",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xdmcp::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xdmcp-Debug-736aa232ee89fd6c4ae6.json",
+					"name" : "X11::Xdmcp",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xext::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xext-Debug-df1d43f9d19a35a59b65.json",
+					"name" : "X11::Xext",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xext::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xext-Debug-7dd39661b255c731b454.json",
+					"name" : "X11::Xext",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xfixes::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xfixes-Debug-b193d638c970365b3558.json",
+					"name" : "X11::Xfixes",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xfixes::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xfixes-Debug-45935cc1f893736e8900.json",
+					"name" : "X11::Xfixes",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xft::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xft-Debug-3ec6e6365aea4e36eb59.json",
+					"name" : "X11::Xft",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xft::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xft-Debug-89749089740a2904e76d.json",
+					"name" : "X11::Xft",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xi::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xi-Debug-10c306a18c9eeffe3edc.json",
+					"name" : "X11::Xi",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xi::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xi-Debug-17ab2e49454c26756af3.json",
+					"name" : "X11::Xi",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xinerama::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xinerama-Debug-f5185e77fb4735cc58d1.json",
+					"name" : "X11::Xinerama",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xinerama::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xinerama-Debug-e440c1ec4f047d92d9f2.json",
+					"name" : "X11::Xinerama",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xkb::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xkb-Debug-4f431c1401ffef3f2daa.json",
+					"name" : "X11::Xkb",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xkb::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xkb-Debug-84f7bc095094cb7e4a03.json",
+					"name" : "X11::Xkb",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xrandr::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xrandr-Debug-707a6988704d68aef3b4.json",
+					"name" : "X11::Xrandr",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xrandr::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xrandr-Debug-02108a26eaea9c5889b0.json",
+					"name" : "X11::Xrandr",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xrender::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xrender-Debug-4cf232969e86a26bf367.json",
+					"name" : "X11::Xrender",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xrender::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xrender-Debug-b4b7750e60ca58fe3748.json",
+					"name" : "X11::Xrender",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xss::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xss-Debug-ce0635875bbb74e01659.json",
+					"name" : "X11::Xss",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xss::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xss-Debug-413d418c6b6a7e6936c2.json",
+					"name" : "X11::Xss",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xt::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xt-Debug-bd260b8adccc82a8ff65.json",
+					"name" : "X11::Xt",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xt::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xt-Debug-5fd4e46172c05a188113.json",
+					"name" : "X11::Xt",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xtst::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xtst-Debug-9978cb855816a81f721b.json",
+					"name" : "X11::Xtst",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xtst::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xtst-Debug-f2c40e972efc812ba568.json",
+					"name" : "X11::Xtst",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::Xutil::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__Xutil-Debug-3ae5266e3153a2b7c345.json",
+					"name" : "X11::Xutil",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::Xutil::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__Xutil-Debug-233f0844a61587cbfbc0.json",
+					"name" : "X11::Xutil",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::xcb::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__xcb-Debug-e1605044613b53b4b802.json",
+					"name" : "X11::xcb",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::xcb::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__xcb-Debug-709b50e815c1f15acefd.json",
+					"name" : "X11::xcb",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::xcb_render::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__xcb_render-Debug-1e540458a19e47ea60cf.json",
+					"name" : "X11::xcb_render",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::xcb_render::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__xcb_render-Debug-a940deaa72520f4e97c0.json",
+					"name" : "X11::xcb_render",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::xcb_shm::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__xcb_shm-Debug-afe2962c52defb611258.json",
+					"name" : "X11::xcb_shm",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::xcb_shm::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__xcb_shm-Debug-5a7872f18ba0360196ab.json",
+					"name" : "X11::xcb_shm",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "X11::xkbcommon::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-X11__xkbcommon-Debug-f137b33735228ef33c8f.json",
+					"name" : "X11::xkbcommon",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "X11::xkbcommon::@7d429ebd5d102775094d",
+					"jsonFile" : "target-X11__xkbcommon-Debug-3d497732d02695944474.json",
+					"name" : "X11::xkbcommon",
+					"projectIndex" : 1
+				}
+			],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						5
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-9ad1a58d4644cf6543fa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "raylib",
+					"childIndexes" : 
+					[
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-raylib-Debug-69761d92b23026d13665.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "raylib"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						12,
+						14,
+						15,
+						17,
+						19,
+						21,
+						23,
+						25,
+						27,
+						30,
+						32,
+						33,
+						35,
+						37,
+						39,
+						41,
+						43,
+						45,
+						47,
+						49,
+						51,
+						53,
+						56,
+						57,
+						60
+					],
+					"build" : "raylib/raylib",
+					"childIndexes" : 
+					[
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-raylib.raylib-Debug-260d7f15a577f60fd9e0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "raylib/src",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						10
+					],
+					"build" : "raylib/raylib/external/glfw",
+					"childIndexes" : 
+					[
+						4
+					],
+					"jsonFile" : "directory-raylib.raylib.external.glfw-Debug-759b3dcac7294ef5337c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 2,
+					"source" : "raylib/src/external/glfw"
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						2,
+						11,
+						13,
+						16,
+						18,
+						20,
+						22,
+						24,
+						26,
+						28,
+						29,
+						31,
+						34,
+						36,
+						38,
+						40,
+						42,
+						44,
+						46,
+						48,
+						50,
+						52,
+						54,
+						55,
+						58,
+						59
+					],
+					"build" : "raylib/raylib/external/glfw/src",
+					"jsonFile" : "directory-raylib.raylib.external.glfw.src-Debug-a72e9c21d46e447e79ad.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 2,
+					"source" : "raylib/src/external/glfw/src",
+					"targetIndexes" : 
+					[
+						1,
+						4
+					]
+				},
+				{
+					"build" : "box2d",
+					"childIndexes" : 
+					[
+						6
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-box2d-Debug-6cffc4198e0b17fef1ed.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 3,
+					"source" : "box2d"
+				},
+				{
+					"build" : "box2d/src",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-box2d.src-Debug-4f5b43caf32ccb5255d1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 3,
+					"source" : "box2d/src",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						3
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "io",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						12,
+						14,
+						15,
+						17,
+						19,
+						21,
+						23,
+						25,
+						27,
+						30,
+						32,
+						33,
+						35,
+						37,
+						39,
+						41,
+						43,
+						45,
+						47,
+						49,
+						51,
+						53,
+						56,
+						57,
+						60
+					],
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2
+					],
+					"name" : "raylib",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						2,
+						10,
+						11,
+						13,
+						16,
+						18,
+						20,
+						22,
+						24,
+						26,
+						28,
+						29,
+						31,
+						34,
+						36,
+						38,
+						40,
+						42,
+						44,
+						46,
+						48,
+						50,
+						52,
+						54,
+						55,
+						58,
+						59
+					],
+					"directoryIndexes" : 
+					[
+						3,
+						4
+					],
+					"name" : "GLFW",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						1,
+						4
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						5,
+						6
+					],
+					"name" : "box2d",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 6,
+					"id" : "box2d::@1702ee254ed0382960a7",
+					"jsonFile" : "target-box2d-Debug-920bbbb06f46df74d615.json",
+					"name" : "box2d",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "glfw::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-glfw-Debug-f001e1d7745f49911666.json",
+					"name" : "glfw",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "io::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-io-Debug-f27a48769d3ae3378bad.json",
+					"name" : "io",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "raylib::@7d429ebd5d102775094d",
+					"jsonFile" : "target-raylib-Debug-85f8fdb12f9741676259.json",
+					"name" : "raylib",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "update_mappings::@a896dd99b4a5c6eab3d9",
+					"jsonFile" : "target-update_mappings-Debug-b5a7807f72e776e29d66.json",
+					"name" : "update_mappings",
+					"projectIndex" : 2
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/kayla/Documents/Io/build",
+		"source" : "/home/kayla/Documents/Io"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}

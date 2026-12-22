@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/kayla/Documents/Io/build/cmake_install.cmake",
+		"/home/kayla/Documents/Io/build/raylib/cmake_install.cmake",
+		"/home/kayla/Documents/Io/build/raylib/raylib/cmake_install.cmake",
+		"/home/kayla/Documents/Io/build/raylib/raylib/external/glfw/cmake_install.cmake",
+		"/home/kayla/Documents/Io/build/raylib/raylib/external/glfw/src/cmake_install.cmake",
+		"/home/kayla/Documents/Io/build/box2d/cmake_install.cmake",
+		"/home/kayla/Documents/Io/build/box2d/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
