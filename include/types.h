@@ -58,6 +58,7 @@ struct Frag {
 };
 
 struct Player {
+    bool Dead;
     float Health;
     b2Vec2 Pos;
     enum Playerstate State;

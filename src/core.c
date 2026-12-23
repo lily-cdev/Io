@@ -5,6 +5,7 @@
 #include <arrow.h>
 
 int main() {
+	Net_Init();
 	SetConfigFlags(FLAG_WINDOW_RESIZABLE);
 	InitWindow(Core.Resolution.x, Core.Resolution.y, "tb2");
 	MaximizeWindow();
@@ -12,13 +13,13 @@ int main() {
 	Core.Face = LoadFontFromMemory(".ttf", Packed_Font, Packed_Font_Len, 256, NULL, 0);
 	RenderTexture2D Carrier = LoadRenderTexture(Core.Resolution.x, Core.Resolution.y);
 	Image Image_Carrier = LoadImageFromMemory(".png", Packed_Pod, Packed_Pod_Len);
-	Core.Pod = LoadTextureFromImage(Image_Carrier);//free!
+	Core.Pod = LoadTextureFromImage(Image_Carrier);
 	UnloadImage(Image_Carrier);
 	Image_Carrier = LoadImageFromMemory(".png", Packed_Player, Packed_Player_Len);
-	Core.Player = LoadTextureFromImage(Image_Carrier);//free!
+	Core.Player = LoadTextureFromImage(Image_Carrier);
 	UnloadImage(Image_Carrier);
 	Image_Carrier = LoadImageFromMemory(".png", Packed_Arrow, Packed_Arrow_Len);
-	Core.Arrow = LoadTextureFromImage(Image_Carrier);//free!
+	Core.Arrow = LoadTextureFromImage(Image_Carrier);
 	UnloadImage(Image_Carrier);
 	while (!WindowShouldClose()) {
 		Interface.Mouse = (Vector2){ GetMouseX(), GetMouseY() };

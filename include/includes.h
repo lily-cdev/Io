@@ -8,3 +8,6 @@
 #include <stdint.h>
 #include <box2d/box2d.h>
 #include <raymath.h>
+#include <net.h>
+
+bool Net_Init();

@@ -7,7 +7,7 @@ void Render_Menu() {
 	Carrier = Render_Button((Vector2){ 20, 160 }, 144, "join lan:", (UI_Link){ .Carrier = &Set_Field, .Parameter1.Integer = T_LAN });
 	Carrier.y = 160;
 	Carrier.x = Render_Textbox(Carrier, T_LAN, Interface.Address, 15);
-	if (strlen(Interface.Address) == 15) {
+	if (strlen(Interface.Address) >= 7) {
 		Render_Button(Carrier, 144, "connect!", (UI_Link){ .Carrier = NULL });
 	}
 	Render_Button((Vector2){ 20, 300 }, 144, "host lan", (UI_Link){ .Carrier = &Set_Tab, .Parameter1.Integer = T_Lobby });
@@ -32,7 +32,7 @@ void Render_Lobby() {
 	Vector2 Size = MeasureTextEx(Core.Face, Text, 144, 14);
 	DrawTextEx(Core.Face, Text, (Vector2){ (Core.Resolution.x * 0.5f) - (Size.x * 0.5f), (Core.Resolution.y * 0.5f) - (Size.y * 0.5f) }, 144, 14, Colors.Abyss_Black);
 	//TMP!!!!
-	Set_Tab((Param){ .Integer = T_Game }, (Param){ });
+	//Set_Tab((Param){ .Integer = T_Game }, (Param){ });
 	//TMPEND!!!
 }
 
@@ -41,13 +41,11 @@ float Anti_FPS = 1.0f / 60;
 void Spawn_Player(bool Spawning_Host) {
 	Vector2 Spot = Pick_Spot();
 	struct Player* Ptr = (Spawning_Host ? &Host.Host : &Host.Client);
-	if (Spawning_Host) {
-		b2Body_SetTransform(Host.Host.Char, (b2Vec2){ Spot.x * px_to_ft, Spot.y * px_to_ft }, b2Body_GetRotation(Host.Host.Char));
-	} else {
-		b2Body_SetTransform(Host.Client.Char, (b2Vec2){ Spot.x * px_to_ft, Spot.y * px_to_ft }, b2Body_GetRotation(Host.Client.Char));
-	}
+	b2Body_SetTransform(Ptr->Char, (b2Vec2){ Spot.x * px_to_ft, Spot.y * px_to_ft }, b2Body_GetRotation(Ptr->Char));
 	Ptr->State = P_Spawning;
 	Ptr->Ticker = 0.75f;
+	Ptr->Dead = false;
+	Ptr->Health = 150;
 	Ptr->Mining_Node = -1;
 }
 
@@ -67,13 +65,50 @@ void Render_Blood() {
 	}
 };
 
-void Render_Game() {
+void Host_Preloop() {
 	for (int C1 = 0; C1 < 2; C1++) {
 		struct Player* Ptr = (C1 == 0 ? &Host.Host : &Host.Client);
 		Ptr->Pos = b2Body_GetPosition(Ptr->Char);
 		Ptr->Pos.x *= ft_to_px;
 		Ptr->Pos.y *= ft_to_px;
 	}
+	for (int C1 = 0; C1 < 2; C1++) {
+		struct Player* Ptr = (C1 == 0 ? &Host.Host : &Host.Client);
+		if (Ptr->Health <= 0 && !Ptr->Dead) {
+			Ptr->Health = 0;
+			Ptr->Dead = true;
+			for (int C1 = 0; C1 < 64; C1++) {
+				Push_Bloodstreak((struct Bloodstreak) {
+					.Start_Pos = (Vector2){ Ptr->Pos.x, Ptr->Pos.y },
+					.Vel = GetRandomValue(0, 120) + 500,
+					.Rot = (C1 * 5.625f) + GetRandomValue(-5, 5),
+					.Size = GetRandomValue(30, 50),
+					.Drag = GetRandomValue(500, 700)
+				});
+			}
+			Spawn_Player(!((bool)C1));
+			Ptr->Pos = b2Body_GetPosition(Ptr->Char);
+			Ptr->Pos.x *= ft_to_px;
+			Ptr->Pos.y *= ft_to_px;
+		}
+	}
+}
+
+void Host_Postloop() {
+	for (int C1 = 0; C1 < Host.Node_Ct; C1++) {
+		if (Host.Nodes[C1].Dying > 0) {
+			Host.Nodes[C1].Dying -= GetFrameTime();
+			for (int C2 = 0; C2 < Host.Nodes[C1].Frag_Ct; C2++) {
+				Host.Nodes[C1].Frags[C2].Pos.x += GetFrameTime() * Host.Nodes[C1].Frags[C2].Vel.x * Host.Nodes[C1].Dying;
+				Host.Nodes[C1].Frags[C2].Pos.y += GetFrameTime() * Host.Nodes[C1].Frags[C2].Vel.y * Host.Nodes[C1].Dying;
+			}
+		}
+	}
+
+	//send the entire bundle to KLIENT
+}
+
+void Render_Game() {
 	Pos = (Vector2){ Core.Resolution.x * 0.5f, Core.Resolution.y * 0.5f };
 	for (int C1 = 0; C1 < 4; C1++) {
 		Vector2 Offset = { 0 };
@@ -93,12 +128,9 @@ void Render_Game() {
 			Rectangle Dest = { translate(Host.Nodes[C1].Pos).x, translate(Host.Nodes[C1].Pos).y, Scaled, Scaled};
 			DrawTexturePro(Host.Nodes[C1].Texture.texture, Src, Dest, Origin, 0.0f, Colors.Pure_White);
 		} else if (Host.Nodes[C1].Dying > 0) {
-			Host.Nodes[C1].Dying -= GetFrameTime();
 			Color Subcolor = Colors.Basalt_Gray;
 			Subcolor.a = Host.Nodes[C1].Dying * 85;
 			for (int C2 = 0; C2 < Host.Nodes[C1].Frag_Ct; C2++) {
-				Host.Nodes[C1].Frags[C2].Pos.x += GetFrameTime() * Host.Nodes[C1].Frags[C2].Vel.x * Host.Nodes[C1].Dying;
-				Host.Nodes[C1].Frags[C2].Pos.y += GetFrameTime() * Host.Nodes[C1].Frags[C2].Vel.y * Host.Nodes[C1].Dying;
 				DrawCircle(Host.Nodes[C1].Frags[C2].Pos.x + Pos.x - Host.Host.Pos.x, Host.Nodes[C1].Frags[C2].Pos.y + Pos.y - Host.Host.Pos.y, Host.Nodes[C1].Frags[C2].Size,
 					Subcolor);
 			}
@@ -127,9 +159,11 @@ void Render_Game() {
 			DrawTexturePro(Core.Pod, (Rectangle){ 0, 0, Core.Pod.width, Core.Pod.height }, (Rectangle){ Ptr->Pos.x - Host.Host.Pos.x + Pos.x, Ptr->Pos.y -
 				Host.Host.Pos.y + Pos.y, Scaled, Scaled }, (Vector2){ Scaled * 0.5f, Scaled * 0.5f }, 0.0f, Colors.Pure_White);
 		} else {
-			float Size = Core.Player.width;
-			DrawTexturePro(Core.Player, (Rectangle){ 0, 0, Size, Size }, (Rectangle){ Ptr->Pos.x - Host.Host.Pos.x + Pos.x, Ptr->Pos.y - Host.Host.Pos.y + Pos.y, Size,
-				Size }, (Vector2){ Size * 0.5f, Size * 0.5f }, Ptr->Rotation, Colors.Pure_White);
+			if (!Ptr->Dead) {
+				float Size = Core.Player.width;
+				DrawTexturePro(Core.Player, (Rectangle){ 0, 0, Size, Size }, (Rectangle){ Ptr->Pos.x - Host.Host.Pos.x + Pos.x, Ptr->Pos.y - Host.Host.Pos.y + Pos.y, Size,
+					Size }, (Vector2){ Size * 0.5f, Size * 0.5f }, Ptr->Rotation, Colors.Pure_White);
+			}
 		}
 	}
 	Rectangle Src = { 0, 0, Host.Background.texture.width, -Host.Background.texture.height };
@@ -138,10 +172,7 @@ void Render_Game() {
 	//endtmp
 	if (fabsf(Host.Host.Pos.x - Host.Client.Pos.x) > Core.Resolution.x * 0.5f || fabsf(Host.Host.Pos.y - Host.Client.Pos.y) > Core.Resolution.y * 0.5f) {
 		float Angle = atan2f(Host.Client.Pos.y - Host.Host.Pos.y, Host.Client.Pos.x - Host.Host.Pos.x);
-		Vector2 Subpos = {
-			(cosf(Angle) * 750) + Pos.x,
-			(sinf(Angle) * 750) + Pos.y
-		};
+		Vector2 Subpos = { (cosf(Angle) * 750) + Pos.x, (sinf(Angle) * 750) + Pos.y };
 		float Size = Core.Arrow.width;
 		DrawTexturePro(Core.Arrow, (Rectangle){ 0, 0, Size, Size }, (Rectangle){ Subpos.x, Subpos.y, Size, Size }, (Vector2){ Size * 0.5f, Size * 0.5f }, (Angle *
 			RAD2DEG) + 90, Colors.Pure_White);
@@ -198,5 +229,11 @@ void Render_Game() {
 void (*Tab_Functions[3])() = { &Render_Menu, &Render_Lobby, &Render_Game };
 
 void Render_Main() {
+	if (Core.Tab == T_Game) {
+		Host_Preloop();
+	}
 	Tab_Functions[Core.Tab]();
+	if (Core.Tab == T_Game) {
+		Host_Postloop();
+	}
 }

@@ -78,7 +78,7 @@ void Process_Input() {
 		}
 		if (Core.Tab == T_Game) {
 			Host.Host.Rotation = atan2f(Interface.Mouse.y - (Core.Resolution.y * 0.5f), Interface.Mouse.x - (Core.Resolution.x * 0.5f)) * RAD2DEG;
-			if (IsMouseButtonPressed(MOUSE_BUTTON_LEFT) && !Interface.Link.Carrier) {
+			if (IsMouseButtonPressed(MOUSE_BUTTON_LEFT) && !Interface.Link.Carrier && Host.Host.State == P_Free && !Host.Host.Dead) {
 				Vector2 Dir = {
 					cosf(Host.Host.Rotation * DEG2RAD),
 					sinf(Host.Host.Rotation * DEG2RAD)
@@ -108,19 +108,20 @@ void Process_Input() {
 					for (int C1 = 0; C1 < Max; C1++) {
 						Push_Bloodstreak((struct Bloodstreak){
 							.Start_Pos = Hit_Pos,
-							.Vel = (70/*damage*/ * 5) + GetRandomValue(0, 120),
+							.Vel = (70/*damage*/ * 4.5f) + GetRandomValue(0, 120),
 							.Rot = Host.Host.Rotation + GetRandomValue(-30, 30),
 							.Size = GetRandomValue(20, 40),
 							.Drag = GetRandomValue(500, 700)
 						});
 					}
+					Host.Client.Health = fmaxf(Host.Client.Health - 70, 0);
 					puts("hit");
 				} else {
 					puts("miss");
 				}
 			}
 			Vector2 Dir = { };
-			if (Host.Host.State == P_Free) {
+			if (Host.Host.State == P_Free && !Host.Host.Dead) {
 				if (IsKeyDown(KEY_W)) {
 					Dir.y -= 1;
 				}
@@ -140,7 +141,7 @@ void Process_Input() {
 			int Speed = (IsKeyDown(KEY_LEFT_SHIFT) ? 35 : 10);
 			b2Vec2 Vel = { Dir.x * Speed, Dir.y * Speed };
 			b2Body_SetLinearVelocity(Host.Host.Char, Vel);
-			if (IsKeyPressed(KEY_T)) {
+			if (IsKeyPressed(KEY_T) && !Host.Host.Dead) {
 				if (Host.Host.State == P_Free) {
 					Host.Host.State = P_Crafting;
 				} else if (Host.Host.State == P_Crafting) {

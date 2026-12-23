@@ -58,6 +58,7 @@ void Render_Main();
 void Generate_Game();
 void Spawn_Player(bool Spawning_Host);
 Vector2 Pick_Spot();
+void Push_Bloodstreak(struct Bloodstreak Substreak);
 
 extern struct Proto_Core Core;
 extern struct Proto_Host Host;
